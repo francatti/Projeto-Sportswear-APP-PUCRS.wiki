@@ -1,0 +1,15 @@
+**Guidelines do Projeto para o time de Engenharia de Software:**
+
+**1:** Para cada FEATURE, REALEASE e HOTFIX, usar uma BRANCH específica para tal, se utilizando de números de versões para identificar toda vez que houver um MERGE dessa BRANCH na MASTER. Sendo assim, serão no total ao mínimo 5 BRANCHES para o projeto em questão: FEATURE BRANCH, STAGING BRANCH, RELEASE BRANCH, MASTER BRANCH E HOTFIX BRANCH.
+
+**2:** PULL REQUESTS serão feitas quando cada FEATURE específica for finalizada, como por exemplo quando a FEATURE do CARRINHO for finalizada o PULL REQUEST deverá ser feito. Além disso, quando um conjunto de FEATURES unidos formarem uma RELEASE, como no caso da FEATURE de Cliente e a FEATURE de Operador do Sistema forem finalizadas, um PULL REQUEST dessa RELEASE poderá ser feito também. Assim como, em casos de HOTFIX, assim que o problema for solucionado, como quando na parte da INTERFACE DE CADASTRO do cliente o botão não estar funcionando como deveria e após descobrir a razão e achar a solução, o PULL REQUEST desse HOTFIX deverá ser feito.
+
+**3:** MERGE REQUEST terão uma sequência lógica a seguirem, devendo acontecerem na seguinte sequência: um MERGE REQUEST virá quando em nossa FEATURE BRANCH uma FEATURE FOR finalizada e pronta para integrar a nossa STAGING BRANCH, que por seguinte como dito, a cada conjunto de FEATURES importantes irão se tornar RELEASES, que terão então um MERGE REQUEST para a RELEASE BRANCH, após testes e correções dessa RELEASE lançada, a mesma poderá então ter um MERGE REQUEST para a nossa MASTER BRANCH. O único MERGE REQUEST que irá quebrar essa sequência será o dos HOTFIXS, que deverão a qualquer momento que finalizados chamarem um MERGE REQUEST inicialmente para a STAGING BRANCH e posteriormente para a MASTER BRANCH.
+
+**4:** Evitar ao máximo COMMITAR mudanças com mais de um propósito, pois dificulta a análise das mudanças no projeto, sendo muito mais benéfico fazer diversos COMMITS menores do que um só grande COMMIT, podendo rastrear melhor o impacto de cada alteração e caso necessário retornar ao COMMIT anterior caso algo nele esteja errado ou esteja afetando negativamente a aplicação.
+
+**5:** No caso citado anteriormente, em que o último COMMIT por exemplo acabe afetando negativamente a aplicação, deve-se usar o RESET da BRANCH que foi afetada pelo COMMIT e que causou o problema, retornando para o COMMIT anterior.
+
+**6:** As TAGS deverão ser usadas todas as vezes em que quisermos preservar o estado atual do PROJETO como um marco importante já definido anteriormente ou quando o software do projeto estiver pronto para ser implantado diretamente da MASTER.
+
+**7:** As mensagens de COMMIT deverão vir com o padrão inicial de um verbo no passado indicando o que foi feito naquele evento, como, FIXED para hotfixes e UPDATED para updates no projeto, seguidas de uma breve explicação do que foi adicionado naquele COMMIT.
